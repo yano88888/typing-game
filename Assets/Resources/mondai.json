@@ -1,0 +1,2012 @@
+{
+  "questions": [
+    {
+      "furigana": "りんご",
+      "question": "林檎"
+    },
+    {
+      "furigana": "えんぴつ",
+      "question": "鉛筆"
+    },
+    {
+      "furigana": "じてんしゃ",
+      "question": "自転車"
+    },
+    {
+      "furigana": "くるま",
+      "question": "車"
+    },
+    {
+      "furigana": "がっこう",
+      "question": "学校"
+    },
+    {
+      "furigana": "ともだち",
+      "question": "友達"
+    },
+    {
+      "furigana": "せんせい",
+      "question": "先生"
+    },
+    {
+      "furigana": "いぬ",
+      "question": "犬"
+    },
+    {
+      "furigana": "ねこ",
+      "question": "猫"
+    },
+    {
+      "furigana": "えほん",
+      "question": "絵本"
+    },
+    {
+      "furigana": "はな",
+      "question": "花"
+    },
+    {
+      "furigana": "そら",
+      "question": "空"
+    },
+    {
+      "furigana": "たいよう",
+      "question": "太陽"
+    },
+    {
+      "furigana": "つき",
+      "question": "月"
+    },
+    {
+      "furigana": "ほし",
+      "question": "星"
+    },
+    {
+      "furigana": "やま",
+      "question": "山"
+    },
+    {
+      "furigana": "かわ",
+      "question": "川"
+    },
+    {
+      "furigana": "うみ",
+      "question": "海"
+    },
+    {
+      "furigana": "かぜ",
+      "question": "風"
+    },
+    {
+      "furigana": "あめ",
+      "question": "雨"
+    },
+    {
+      "furigana": "ゆき",
+      "question": "雪"
+    },
+    {
+      "furigana": "き",
+      "question": "木"
+    },
+    {
+      "furigana": "もり",
+      "question": "森"
+    },
+    {
+      "furigana": "はし",
+      "question": "橋"
+    },
+    {
+      "furigana": "うち",
+      "question": "家"
+    },
+    {
+      "furigana": "まど",
+      "question": "窓"
+    },
+    {
+      "furigana": "いす",
+      "question": "椅子"
+    },
+    {
+      "furigana": "つくえ",
+      "question": "机"
+    },
+    {
+      "furigana": "ほん",
+      "question": "本"
+    },
+    {
+      "furigana": "てがみ",
+      "question": "手紙"
+    },
+    {
+      "furigana": "しんぶん",
+      "question": "新聞"
+    },
+    {
+      "furigana": "じしょ",
+      "question": "辞書"
+    },
+    {
+      "furigana": "みず",
+      "question": "水"
+    },
+    {
+      "furigana": "おちゃ",
+      "question": "お茶"
+    },
+    {
+      "furigana": "ぎゅうにゅう",
+      "question": "牛乳"
+    },
+    {
+      "furigana": "じゅーす",
+      "question": "ジュース"
+    },
+    {
+      "furigana": "ごはん",
+      "question": "ご飯"
+    },
+    {
+      "furigana": "ぱん",
+      "question": "パン"
+    },
+    {
+      "furigana": "さかな",
+      "question": "魚"
+    },
+    {
+      "furigana": "にく",
+      "question": "肉"
+    },
+    {
+      "furigana": "やさい",
+      "question": "野菜"
+    },
+    {
+      "furigana": "くだもの",
+      "question": "果物"
+    },
+    {
+      "furigana": "けーき",
+      "question": "ケーキ"
+    },
+    {
+      "furigana": "さとう",
+      "question": "砂糖"
+    },
+    {
+      "furigana": "しお",
+      "question": "塩"
+    },
+    {
+      "furigana": "こしょう",
+      "question": "胡椒"
+    },
+    {
+      "furigana": "しょうゆ",
+      "question": "醤油"
+    },
+    {
+      "furigana": "みそ",
+      "question": "味噌"
+    },
+    {
+      "furigana": "おはし",
+      "question": "お箸"
+    },
+    {
+      "furigana": "さら",
+      "question": "皿"
+    },
+    {
+      "furigana": "ちゃわん",
+      "question": "茶碗"
+    },
+    {
+      "furigana": "なべ",
+      "question": "鍋"
+    },
+    {
+      "furigana": "ふらいぱん",
+      "question": "フライパン"
+    },
+    {
+      "furigana": "ないふ",
+      "question": "ナイフ"
+    },
+    {
+      "furigana": "ふぉーく",
+      "question": "フォーク"
+    },
+    {
+      "furigana": "すぷーん",
+      "question": "スプーン"
+    },
+    {
+      "furigana": "れいぞうこ",
+      "question": "冷蔵庫"
+    },
+    {
+      "furigana": "でんわ",
+      "question": "電話"
+    },
+    {
+      "furigana": "けいたい",
+      "question": "携帯"
+    },
+    {
+      "furigana": "こんぴゅーた",
+      "question": "コンピュータ"
+    },
+    {
+      "furigana": "てれび",
+      "question": "テレビ"
+    },
+    {
+      "furigana": "らじお",
+      "question": "ラジオ"
+    },
+    {
+      "furigana": "かめら",
+      "question": "カメラ"
+    },
+    {
+      "furigana": "おんがく",
+      "question": "音楽"
+    },
+    {
+      "furigana": "えいが",
+      "question": "映画"
+    },
+    {
+      "furigana": "げーむ",
+      "question": "ゲーム"
+    },
+    {
+      "furigana": "すぽーつ",
+      "question": "スポーツ"
+    },
+    {
+      "furigana": "さっかー",
+      "question": "サッカー"
+    },
+    {
+      "furigana": "やきゅう",
+      "question": "野球"
+    },
+    {
+      "furigana": "てにす",
+      "question": "テニス"
+    },
+    {
+      "furigana": "ばすけっと",
+      "question": "バスケット"
+    },
+    {
+      "furigana": "およぎ",
+      "question": "泳ぎ"
+    },
+    {
+      "furigana": "くつ",
+      "question": "靴"
+    },
+    {
+      "furigana": "ふく",
+      "question": "服"
+    },
+    {
+      "furigana": "ぼうし",
+      "question": "帽子"
+    },
+    {
+      "furigana": "まふらー",
+      "question": "マフラー"
+    },
+    {
+      "furigana": "てぶくろ",
+      "question": "手袋"
+    },
+    {
+      "furigana": "うわぎ",
+      "question": "上着"
+    },
+    {
+      "furigana": "ずぼん",
+      "question": "ズボン"
+    },
+    {
+      "furigana": "すかーと",
+      "question": "スカート"
+    },
+    {
+      "furigana": "しゃつ",
+      "question": "シャツ"
+    },
+    {
+      "furigana": "せーたー",
+      "question": "セーター"
+    },
+    {
+      "furigana": "けしごむ",
+      "question": "消しゴム"
+    },
+    {
+      "furigana": "のーと",
+      "question": "ノート"
+    },
+    {
+      "furigana": "しゅくだい",
+      "question": "宿題"
+    },
+    {
+      "furigana": "でんしゃ",
+      "question": "電車"
+    },
+    {
+      "furigana": "きっぷ",
+      "question": "切符"
+    },
+    {
+      "furigana": "え",
+      "question": "絵"
+    },
+    {
+      "furigana": "かいが",
+      "question": "絵画"
+    },
+    {
+      "furigana": "びじゅつ",
+      "question": "美術"
+    },
+    {
+      "furigana": "えんげき",
+      "question": "演劇"
+    },
+    {
+      "furigana": "にほん",
+      "question": "日本"
+    },
+    {
+      "furigana": "にほんご",
+      "question": "日本語"
+    },
+    {
+      "furigana": "せかい",
+      "question": "世界"
+    },
+    {
+      "furigana": "せいかつ",
+      "question": "生活"
+    },
+    {
+      "furigana": "にちじょう",
+      "question": "日常"
+    },
+    {
+      "furigana": "きせつ",
+      "question": "季節"
+    },
+    {
+      "furigana": "はる",
+      "question": "春"
+    },
+    {
+      "furigana": "なつ",
+      "question": "夏"
+    },
+    {
+      "furigana": "あき",
+      "question": "秋"
+    },
+    {
+      "furigana": "ふゆ",
+      "question": "冬"
+    },
+    {
+      "furigana": "ひ",
+      "question": "日"
+    },
+    {
+      "furigana": "つき",
+      "question": "月"
+    },
+    {
+      "furigana": "ほし",
+      "question": "星"
+    },
+    {
+      "furigana": "やま",
+      "question": "山"
+    },
+    {
+      "furigana": "かわ",
+      "question": "川"
+    },
+    {
+      "furigana": "うみ",
+      "question": "海"
+    },
+    {
+      "furigana": "かぜ",
+      "question": "風"
+    },
+    {
+      "furigana": "あめ",
+      "question": "雨"
+    },
+    {
+      "furigana": "ゆき",
+      "question": "雪"
+    },
+    {
+      "furigana": "き",
+      "question": "木"
+    },
+    {
+      "furigana": "もり",
+      "question": "森"
+    },
+    {
+      "furigana": "はし",
+      "question": "橋"
+    },
+    {
+      "furigana": "たべもの",
+      "question": "食べ物"
+    },
+    {
+      "furigana": "のみもの",
+      "question": "飲み物"
+    },
+    {
+      "furigana": "どうぶつ",
+      "question": "動物"
+    },
+    {
+      "furigana": "しょくぶつ",
+      "question": "植物"
+    },
+    {
+      "furigana": "ひと",
+      "question": "人"
+    },
+    {
+      "furigana": "いぬ",
+      "question": "犬"
+    },
+    {
+      "furigana": "ねこ",
+      "question": "猫"
+    },
+    {
+      "furigana": "うさぎ",
+      "question": "兎"
+    },
+    {
+      "furigana": "とり",
+      "question": "鳥"
+    },
+    {
+      "furigana": "さかな",
+      "question": "魚"
+    },
+    {
+      "furigana": "うま",
+      "question": "馬"
+    },
+    {
+      "furigana": "ひつじ",
+      "question": "羊"
+    },
+    {
+      "furigana": "うし",
+      "question": "牛"
+    },
+    {
+      "furigana": "ぶた",
+      "question": "豚"
+    },
+    {
+      "furigana": "にわとり",
+      "question": "鶏"
+    },
+    {
+      "furigana": "ぞう",
+      "question": "象"
+    },
+    {
+      "furigana": "きりん",
+      "question": "麒麟"
+    },
+    {
+      "furigana": "らいおん",
+      "question": "ライオン"
+    },
+    {
+      "furigana": "とら",
+      "question": "虎"
+    },
+    {
+      "furigana": "さる",
+      "question": "猿"
+    },
+    {
+      "furigana": "ぱんだ",
+      "question": "パンダ"
+    },
+    {
+      "furigana": "ぺんぎん",
+      "question": "ペンギン"
+    },
+    {
+      "furigana": "くま",
+      "question": "熊"
+    },
+    {
+      "furigana": "りす",
+      "question": "栗鼠"
+    },
+    {
+      "furigana": "かえる",
+      "question": "蛙"
+    },
+    {
+      "furigana": "へび",
+      "question": "蛇"
+    },
+    {
+      "furigana": "わに",
+      "question": "鰐"
+    },
+    {
+      "furigana": "たまご",
+      "question": "卵"
+    },
+    {
+      "furigana": "にく",
+      "question": "肉"
+    },
+    {
+      "furigana": "やさい",
+      "question": "野菜"
+    },
+    {
+      "furigana": "くだもの",
+      "question": "果物"
+    },
+    {
+      "furigana": "ぱん",
+      "question": "パン"
+    },
+    {
+      "furigana": "すし",
+      "question": "寿司"
+    },
+    {
+      "furigana": "てんぷら",
+      "question": "天ぷら"
+    },
+    {
+      "furigana": "らーめん",
+      "question": "ラーメン"
+    },
+    {
+      "furigana": "うどん",
+      "question": "うどん"
+    },
+    {
+      "furigana": "そば",
+      "question": "そば"
+    },
+    {
+      "furigana": "やきそば",
+      "question": "焼きそば"
+    },
+    {
+      "furigana": "おこのみやき",
+      "question": "お好み焼き"
+    },
+    {
+      "furigana": "たこやき",
+      "question": "たこ焼き"
+    },
+    {
+      "furigana": "おにぎり",
+      "question": "おにぎり"
+    },
+    {
+      "furigana": "べんとう",
+      "question": "弁当"
+    },
+    {
+      "furigana": "さけ",
+      "question": "酒"
+    },
+    {
+      "furigana": "うめぼし",
+      "question": "梅干し"
+    },
+    {
+      "furigana": "とうふ",
+      "question": "豆腐"
+    },
+    {
+      "furigana": "なっとう",
+      "question": "納豆"
+    },
+    {
+      "furigana": "みそしる",
+      "question": "味噌汁"
+    },
+    {
+      "furigana": "たまねぎ",
+      "question": "玉ねぎ"
+    },
+    {
+      "furigana": "じゃがいも",
+      "question": "じゃが芋"
+    },
+    {
+      "furigana": "にんじん",
+      "question": "人参"
+    },
+    {
+      "furigana": "きゅうり",
+      "question": "胡瓜"
+    },
+    {
+      "furigana": "なす",
+      "question": "茄子"
+    },
+    {
+      "furigana": "ぴーまん",
+      "question": "ピーマン"
+    },
+    {
+      "furigana": "とうもろこし",
+      "question": "とうもろこし"
+    },
+    {
+      "furigana": "きゃべつ",
+      "question": "キャベツ"
+    },
+    {
+      "furigana": "はくさい",
+      "question": "白菜"
+    },
+    {
+      "furigana": "れたす",
+      "question": "レタス"
+    },
+    {
+      "furigana": "ほうれんそう",
+      "question": "ほうれん草"
+    },
+    {
+      "furigana": "ぶどう",
+      "question": "葡萄"
+    },
+    {
+      "furigana": "りんご",
+      "question": "林檎"
+    },
+    {
+      "furigana": "みかん",
+      "question": "蜜柑"
+    },
+    {
+      "furigana": "いちご",
+      "question": "苺"
+    },
+    {
+      "furigana": "ばなな",
+      "question": "バナナ"
+    },
+    {
+      "furigana": "すいか",
+      "question": "西瓜"
+    },
+    {
+      "furigana": "もも",
+      "question": "桃"
+    },
+    {
+      "furigana": "なし",
+      "question": "梨"
+    },
+    {
+      "furigana": "かき",
+      "question": "柿"
+    },
+    {
+      "furigana": "びわ",
+      "question": "枇杷"
+    },
+    {
+      "furigana": "さくらんぼ",
+      "question": "桜んぼ"
+    },
+    {
+      "furigana": "めろん",
+      "question": "メロン"
+    },
+    {
+      "furigana": "ぱいなっぷる",
+      "question": "パイナップル"
+    },
+    {
+      "furigana": "おれんじ",
+      "question": "オレンジ"
+    },
+    {
+      "furigana": "ぐれーぷふるーつ",
+      "question": "グレープフルーツ"
+    },
+    {
+      "furigana": "きうい",
+      "question": "キウイ"
+    },
+    {
+      "furigana": "れもん",
+      "question": "レモン"
+    },
+    {
+      "furigana": "かぼちゃ",
+      "question": "南瓜"
+    },
+    {
+      "furigana": "とうがらし",
+      "question": "唐辛子"
+    },
+    {
+      "furigana": "さつまいも",
+      "question": "薩摩芋"
+    },
+    {
+      "furigana": "だいこん",
+      "question": "大根"
+    },
+    {
+      "furigana": "ごぼう",
+      "question": "ごぼう"
+    },
+    {
+      "furigana": "れんこん",
+      "question": "蓮根"
+    },
+    {
+      "furigana": "えだまめ",
+      "question": "枝豆"
+    },
+    {
+      "furigana": "あさつき",
+      "question": "浅葱"
+    },
+    {
+      "furigana": "みょうが",
+      "question": "茗荷"
+    },
+    {
+      "furigana": "しょうが",
+      "question": "生姜"
+    },
+    {
+      "furigana": "わさび",
+      "question": "山葵"
+    },
+    {
+      "furigana": "ごま",
+      "question": "胡麻"
+    },
+    {
+      "furigana": "しそ",
+      "question": "紫蘇"
+    },
+    {
+      "furigana": "ほうじちゃ",
+      "question": "焙じ茶"
+    },
+    {
+      "furigana": "こうちゃ",
+      "question": "紅茶"
+    },
+    {
+      "furigana": "げんまいちゃ",
+      "question": "玄米茶"
+    },
+    {
+      "furigana": "むぎちゃ",
+      "question": "麦茶"
+    },
+    {
+      "furigana": "こーひー",
+      "question": "コーヒー"
+    },
+    {
+      "furigana": "こうひょう",
+      "question": "高評価"
+    },
+    {
+      "furigana": "あんぜん",
+      "question": "安全"
+    },
+    {
+      "furigana": "かんしん",
+      "question": "感心"
+    },
+    {
+      "furigana": "きょうみ",
+      "question": "興味"
+    },
+    {
+      "furigana": "けいけん",
+      "question": "経験"
+    },
+    {
+      "furigana": "けんこう",
+      "question": "健康"
+    },
+    {
+      "furigana": "さくひん",
+      "question": "作品"
+    },
+    {
+      "furigana": "さんせい",
+      "question": "賛成"
+    },
+    {
+      "furigana": "しあわせ",
+      "question": "幸せ"
+    },
+    {
+      "furigana": "じしん",
+      "question": "自信"
+    },
+    {
+      "furigana": "しょうがっこう",
+      "question": "小学校"
+    },
+    {
+      "furigana": "ちゅうがっこう",
+      "question": "中学校"
+    },
+    {
+      "furigana": "こうこう",
+      "question": "高校"
+    },
+    {
+      "furigana": "だいがく",
+      "question": "大学"
+    },
+    {
+      "furigana": "たいいく",
+      "question": "体育"
+    },
+    {
+      "furigana": "びょういん",
+      "question": "病院"
+    },
+    {
+      "furigana": "えいがかん",
+      "question": "映画館"
+    },
+    {
+      "furigana": "たいいくかん",
+      "question": "体育館"
+    },
+    {
+      "furigana": "としょかん",
+      "question": "図書館"
+    },
+    {
+      "furigana": "びじゅつかん",
+      "question": "美術館"
+    },
+    {
+      "furigana": "こうえん",
+      "question": "公園"
+    },
+    {
+      "furigana": "ゆうえんち",
+      "question": "遊園地"
+    },
+    {
+      "furigana": "どうぶつえん",
+      "question": "動物園"
+    },
+    {
+      "furigana": "すいぞくかん",
+      "question": "水族館"
+    },
+    {
+      "furigana": "びじゅつ",
+      "question": "美術"
+    },
+    {
+      "furigana": "えんげき",
+      "question": "演劇"
+    },
+    {
+      "furigana": "けんぶつ",
+      "question": "見物"
+    },
+    {
+      "furigana": "おんがく",
+      "question": "音楽"
+    },
+    {
+      "furigana": "びょういん",
+      "question": "病院"
+    },
+    {
+      "furigana": "いりょう",
+      "question": "医療"
+    },
+    {
+      "furigana": "かがく",
+      "question": "科学"
+    },
+    {
+      "furigana": "すうがく",
+      "question": "数学"
+    },
+    {
+      "furigana": "かがく",
+      "question": "化学"
+    },
+    {
+      "furigana": "ぶつり",
+      "question": "物理"
+    },
+    {
+      "furigana": "たいいく",
+      "question": "体育"
+    },
+    {
+      "furigana": "しぜん",
+      "question": "自然"
+    },
+    {
+      "furigana": "れきし",
+      "question": "歴史"
+    },
+    {
+      "furigana": "ちり",
+      "question": "地理"
+    },
+    {
+      "furigana": "こくご",
+      "question": "国語"
+    },
+    {
+      "furigana": "えいご",
+      "question": "英語"
+    },
+    {
+      "furigana": "しんぶん",
+      "question": "新聞"
+    },
+    {
+      "furigana": "てれび",
+      "question": "テレビ"
+    },
+    {
+      "furigana": "らじお",
+      "question": "ラジオ"
+    },
+    {
+      "furigana": "こんぴゅーた",
+      "question": "コンピュータ"
+    },
+    {
+      "furigana": "けいたい",
+      "question": "携帯"
+    },
+    {
+      "furigana": "でんわ",
+      "question": "電話"
+    },
+    {
+      "furigana": "めーる",
+      "question": "メール"
+    },
+    {
+      "furigana": "さーびす",
+      "question": "サービス"
+    },
+    {
+      "furigana": "こうつう",
+      "question": "交通"
+    },
+    {
+      "furigana": "でんしゃ",
+      "question": "電車"
+    },
+    {
+      "furigana": "ちかてつ",
+      "question": "地下鉄"
+    },
+    {
+      "furigana": "ばす",
+      "question": "バス"
+    },
+    {
+      "furigana": "たくしー",
+      "question": "タクシー"
+    },
+    {
+      "furigana": "ひこうき",
+      "question": "飛行機"
+    },
+    {
+      "furigana": "ふね",
+      "question": "船"
+    },
+    {
+      "furigana": "じてんしゃ",
+      "question": "自転車"
+    },
+    {
+      "furigana": "くるま",
+      "question": "車"
+    },
+    {
+      "furigana": "あるき",
+      "question": "歩き"
+    },
+    {
+      "furigana": "こうつうじこ",
+      "question": "交通事故"
+    },
+    {
+      "furigana": "みち",
+      "question": "道"
+    },
+    {
+      "furigana": "どうろ",
+      "question": "道路"
+    },
+    {
+      "furigana": "つうこう",
+      "question": "通行"
+    },
+    {
+      "furigana": "てんき",
+      "question": "天気"
+    },
+    {
+      "furigana": "きこう",
+      "question": "気候"
+    },
+    {
+      "furigana": "きせつ",
+      "question": "季節"
+    },
+    {
+      "furigana": "ねったいうりん",
+      "question": "熱帯雨林"
+    },
+    {
+      "furigana": "せいてん",
+      "question": "晴天"
+    },
+    {
+      "furigana": "あめ",
+      "question": "雨"
+    },
+    {
+      "furigana": "ゆき",
+      "question": "雪"
+    },
+    {
+      "furigana": "くもり",
+      "question": "曇り"
+    },
+    {
+      "furigana": "かぜ",
+      "question": "風"
+    },
+    {
+      "furigana": "かみなり",
+      "question": "雷"
+    },
+    {
+      "furigana": "たいふう",
+      "question": "台風"
+    },
+    {
+      "furigana": "しんせつ",
+      "question": "新雪"
+    },
+    {
+      "furigana": "ひょう",
+      "question": "氷"
+    },
+    {
+      "furigana": "しも",
+      "question": "霜"
+    },
+    {
+      "furigana": "つき",
+      "question": "月"
+    },
+    {
+      "furigana": "ひ",
+      "question": "日"
+    },
+    {
+      "furigana": "せいざ",
+      "question": "星座"
+    },
+    {
+      "furigana": "うちゅう",
+      "question": "宇宙"
+    },
+    {
+      "furigana": "きかい",
+      "question": "機械"
+    },
+    {
+      "furigana": "こうじょう",
+      "question": "工場"
+    },
+    {
+      "furigana": "はたらき",
+      "question": "働き"
+    },
+    {
+      "furigana": "ぎんこう",
+      "question": "銀行"
+    },
+    {
+      "furigana": "しょくば",
+      "question": "職場"
+    },
+    {
+      "furigana": "こくみん",
+      "question": "国民"
+    },
+    {
+      "furigana": "けいざい",
+      "question": "経済"
+    },
+    {
+      "furigana": "ぎじゅつ",
+      "question": "技術"
+    },
+    {
+      "furigana": "ちりょう",
+      "question": "治療"
+    },
+    {
+      "furigana": "かいけつ",
+      "question": "解決"
+    },
+    {
+      "furigana": "じしん",
+      "question": "自信"
+    },
+    {
+      "furigana": "みらい",
+      "question": "未来"
+    },
+    {
+      "furigana": "うんてん",
+      "question": "運転"
+    },
+    {
+      "furigana": "じてんしゃ",
+      "question": "自転車"
+    },
+    {
+      "furigana": "でんしゃ",
+      "question": "電車"
+    },
+    {
+      "furigana": "ちかてつ",
+      "question": "地下鉄"
+    },
+    {
+      "furigana": "ひこうき",
+      "question": "飛行機"
+    },
+    {
+      "furigana": "ふね",
+      "question": "船"
+    },
+    {
+      "furigana": "ばす",
+      "question": "バス"
+    },
+    {
+      "furigana": "たくしー",
+      "question": "タクシー"
+    },
+    {
+      "furigana": "じてんしゃ",
+      "question": "自転車"
+    },
+    {
+      "furigana": "ふね",
+      "question": "船"
+    },
+    {
+      "furigana": "おうち",
+      "question": "お家"
+    },
+    {
+      "furigana": "がっこう",
+      "question": "学校"
+    },
+    {
+      "furigana": "びょういん",
+      "question": "病院"
+    },
+    {
+      "furigana": "しごと",
+      "question": "仕事"
+    },
+    {
+      "furigana": "がっこう",
+      "question": "学校"
+    },
+    {
+      "furigana": "みせ",
+      "question": "店"
+    },
+    {
+      "furigana": "にほんご",
+      "question": "日本語"
+    },
+    {
+      "furigana": "えいご",
+      "question": "英語"
+    },
+    {
+      "furigana": "ちゅうごくご",
+      "question": "中国語"
+    },
+    {
+      "furigana": "すうがく",
+      "question": "数学"
+    },
+    {
+      "furigana": "りか",
+      "question": "理科"
+    },
+    {
+      "furigana": "しゃかい",
+      "question": "社会"
+    },
+    {
+      "furigana": "かていか",
+      "question": "家庭科"
+    },
+    {
+      "furigana": "たいいく",
+      "question": "体育"
+    },
+    {
+      "furigana": "びじゅつ",
+      "question": "美術"
+    },
+    {
+      "furigana": "おんがく",
+      "question": "音楽"
+    },
+    {
+      "furigana": "たいいく",
+      "question": "体育"
+    },
+    {
+      "furigana": "けんどう",
+      "question": "剣道"
+    },
+    {
+      "furigana": "じゅうどう",
+      "question": "柔道"
+    },
+    {
+      "furigana": "すいえい",
+      "question": "水泳"
+    },
+    {
+      "furigana": "じょうば",
+      "question": "乗馬"
+    },
+    {
+      "furigana": "たっきゅう",
+      "question": "卓球"
+    },
+    {
+      "furigana": "てにす",
+      "question": "テニス"
+    },
+    {
+      "furigana": "やきゅう",
+      "question": "野球"
+    },
+    {
+      "furigana": "さっかー",
+      "question": "サッカー"
+    },
+    {
+      "furigana": "ばれーぼーる",
+      "question": "バレーボール"
+    },
+    {
+      "furigana": "ばすけっとぼーる",
+      "question": "バスケットボール"
+    },
+    {
+      "furigana": "くらす",
+      "question": "クラス"
+    },
+    {
+      "furigana": "ともだち",
+      "question": "友達"
+    },
+    {
+      "furigana": "せんせい",
+      "question": "先生"
+    },
+    {
+      "furigana": "どうぶつ",
+      "question": "動物"
+    },
+    {
+      "furigana": "しょくぶつ",
+      "question": "植物"
+    },
+    {
+      "furigana": "てんき",
+      "question": "天気"
+    },
+    {
+      "furigana": "あめ",
+      "question": "雨"
+    },
+    {
+      "furigana": "くもり",
+      "question": "曇り"
+    },
+    {
+      "furigana": "かぜ",
+      "question": "風"
+    },
+    {
+      "furigana": "そら",
+      "question": "空"
+    },
+    {
+      "furigana": "やま",
+      "question": "山"
+    },
+    {
+      "furigana": "かわ",
+      "question": "川"
+    },
+    {
+      "furigana": "うみ",
+      "question": "海"
+    },
+    {
+      "furigana": "もり",
+      "question": "森"
+    },
+    {
+      "furigana": "こくさい",
+      "question": "国際"
+    },
+    {
+      "furigana": "ちゅうごく",
+      "question": "中国"
+    },
+    {
+      "furigana": "にほん",
+      "question": "日本"
+    },
+    {
+      "furigana": "かんこく",
+      "question": "韓国"
+    },
+    {
+      "furigana": "たいわん",
+      "question": "台湾"
+    },
+    {
+      "furigana": "たいわん",
+      "question": "台湾"
+    },
+    {
+      "furigana": "ちゅうごく",
+      "question": "中国"
+    },
+    {
+      "furigana": "かしつき",
+      "question": "加湿器"
+    },
+    {
+      "furigana": "かんこく",
+      "question": "韓国"
+    },
+    {
+      "furigana": "どいつ",
+      "question": "ドイツ"
+    },
+    {
+      "furigana": "いたりあ",
+      "question": "イタリア"
+    },
+    {
+      "furigana": "ふらんす",
+      "question": "フランス"
+    },
+    {
+      "furigana": "いぎりす",
+      "question": "イギリス"
+    },
+    {
+      "furigana": "すぺいん",
+      "question": "スペイン"
+    },
+    {
+      "furigana": "あめりか",
+      "question": "アメリカ"
+    },
+    {
+      "furigana": "かなしみ",
+      "question": "悲しみ"
+    },
+    {
+      "furigana": "よろこび",
+      "question": "喜び"
+    },
+    {
+      "furigana": "おこり",
+      "question": "怒り"
+    },
+    {
+      "furigana": "けんか",
+      "question": "喧嘩"
+    },
+    {
+      "furigana": "しあわせ",
+      "question": "幸せ"
+    },
+    {
+      "furigana": "あい",
+      "question": "愛"
+    },
+    {
+      "furigana": "すき",
+      "question": "好き"
+    },
+    {
+      "furigana": "きらい",
+      "question": "嫌い"
+    },
+    {
+      "furigana": "うれしい",
+      "question": "嬉しい"
+    },
+    {
+      "furigana": "かなしみ",
+      "question": "悲しみ"
+    },
+    {
+      "furigana": "しあわせ",
+      "question": "幸せ"
+    },
+    {
+      "furigana": "おんがく",
+      "question": "音楽"
+    },
+    {
+      "furigana": "えいが",
+      "question": "映画"
+    },
+    {
+      "furigana": "げーむ",
+      "question": "ゲーム"
+    },
+    {
+      "furigana": "どくしょ",
+      "question": "読書"
+    },
+    {
+      "furigana": "りょこう",
+      "question": "旅行"
+    },
+    {
+      "furigana": "つり",
+      "question": "釣り"
+    },
+    {
+      "furigana": "じょうば",
+      "question": "乗馬"
+    },
+    {
+      "furigana": "えんげき",
+      "question": "演劇"
+    },
+    {
+      "furigana": "しゃしん",
+      "question": "写真"
+    },
+    {
+      "furigana": "かいが",
+      "question": "絵画"
+    },
+    {
+      "furigana": "しゅみ",
+      "question": "趣味"
+    },
+    {
+      "furigana": "いけばな",
+      "question": "生け花"
+    },
+    {
+      "furigana": "うつくしい",
+      "question": "美しい"
+    },
+    {
+      "furigana": "おもしろい",
+      "question": "面白い"
+    },
+    {
+      "furigana": "たいくつ",
+      "question": "退屈"
+    },
+    {
+      "furigana": "たのしい",
+      "question": "楽しい"
+    },
+    {
+      "furigana": "すばらしい",
+      "question": "素晴らしい"
+    },
+    {
+      "furigana": "やさしい",
+      "question": "優しい"
+    },
+    {
+      "furigana": "かなしい",
+      "question": "悲しい"
+    },
+    {
+      "furigana": "きびしい",
+      "question": "厳しい"
+    },
+    {
+      "furigana": "むずかしい",
+      "question": "難しい"
+    },
+    {
+      "furigana": "やすい",
+      "question": "安い"
+    },
+    {
+      "furigana": "たかい",
+      "question": "高い"
+    },
+    {
+      "furigana": "うれしい",
+      "question": "嬉しい"
+    },
+    {
+      "furigana": "きれい",
+      "question": "綺麗"
+    },
+    {
+      "furigana": "はやい",
+      "question": "速い"
+    },
+    {
+      "furigana": "おそい",
+      "question": "遅い"
+    },
+    {
+      "furigana": "あたらしい",
+      "question": "新しい"
+    },
+    {
+      "furigana": "ふるい",
+      "question": "古い"
+    },
+    {
+      "furigana": "つよい",
+      "question": "強い"
+    },
+    {
+      "furigana": "よわい",
+      "question": "弱い"
+    },
+    {
+      "furigana": "きもち",
+      "question": "気持ち"
+    },
+    {
+      "furigana": "はなし",
+      "question": "話"
+    },
+    {
+      "furigana": "ゆめ",
+      "question": "夢"
+    },
+    {
+      "furigana": "ゆめ",
+      "question": "夢"
+    },
+    {
+      "furigana": "すき",
+      "question": "好き"
+    },
+    {
+      "furigana": "きらい",
+      "question": "嫌い"
+    },
+    {
+      "furigana": "すき",
+      "question": "好き"
+    },
+    {
+      "furigana": "うれしい",
+      "question": "嬉しい"
+    },
+    {
+      "furigana": "かなしい",
+      "question": "悲しい"
+    },
+    {
+      "furigana": "おいしい",
+      "question": "美味しい"
+    },
+    {
+      "furigana": "まずい",
+      "question": "不味い"
+    },
+    {
+      "furigana": "あまい",
+      "question": "甘い"
+    },
+    {
+      "furigana": "すっぱい",
+      "question": "酸っぱい"
+    },
+    {
+      "furigana": "にがい",
+      "question": "苦い"
+    },
+    {
+      "furigana": "しおからい",
+      "question": "塩辛い"
+    },
+    {
+      "furigana": "ぴりからい",
+      "question": "ピリ辛い"
+    },
+    {
+      "furigana": "かたい",
+      "question": "固い"
+    },
+    {
+      "furigana": "やわらかい",
+      "question": "柔らかい"
+    },
+    {
+      "furigana": "つめたい",
+      "question": "冷たい"
+    },
+    {
+      "furigana": "あたたかい",
+      "question": "暖かい"
+    },
+    {
+      "furigana": "あつい",
+      "question": "暑い"
+    },
+    {
+      "furigana": "さむい",
+      "question": "寒い"
+    },
+    {
+      "furigana": "きれい",
+      "question": "綺麗"
+    },
+    {
+      "furigana": "みにくい",
+      "question": "醜い"
+    },
+    {
+      "furigana": "うつくしい",
+      "question": "美しい"
+    },
+    {
+      "furigana": "しろい",
+      "question": "白い"
+    },
+    {
+      "furigana": "くろい",
+      "question": "黒い"
+    },
+    {
+      "furigana": "あおい",
+      "question": "青い"
+    },
+    {
+      "furigana": "あかい",
+      "question": "赤い"
+    },
+    {
+      "furigana": "きいろい",
+      "question": "黄色い"
+    },
+    {
+      "furigana": "みどりいろ",
+      "question": "緑色"
+    },
+    {
+      "furigana": "むらさきいろ",
+      "question": "紫色"
+    },
+    {
+      "furigana": "ちゃいろ",
+      "question": "茶色"
+    },
+    {
+      "furigana": "はいいろ",
+      "question": "灰色"
+    },
+    {
+      "furigana": "ピンク",
+      "question": "ピンク"
+    },
+    {
+      "furigana": "オレンジ",
+      "question": "オレンジ"
+    },
+    {
+      "furigana": "おおきい",
+      "question": "大きい"
+    },
+    {
+      "furigana": "ちいさい",
+      "question": "小さい"
+    },
+    {
+      "furigana": "たかい",
+      "question": "高い"
+    },
+    {
+      "furigana": "ひくい",
+      "question": "低い"
+    },
+    {
+      "furigana": "ひろい",
+      "question": "広い"
+    },
+    {
+      "furigana": "せまい",
+      "question": "狭い"
+    },
+    {
+      "furigana": "ながい",
+      "question": "長い"
+    },
+    {
+      "furigana": "みじかい",
+      "question": "短い"
+    },
+    {
+      "furigana": "はやい",
+      "question": "早い"
+    },
+    {
+      "furigana": "おそい",
+      "question": "遅い"
+    },
+    {
+      "furigana": "おもい",
+      "question": "重い"
+    },
+    {
+      "furigana": "かるい",
+      "question": "軽い"
+    },
+    {
+      "furigana": "つよい",
+      "question": "強い"
+    },
+    {
+      "furigana": "よわい",
+      "question": "弱い"
+    },
+    {
+      "furigana": "あつい",
+      "question": "暑い"
+    },
+    {
+      "furigana": "さむい",
+      "question": "寒い"
+    },
+    {
+      "furigana": "あたたかい",
+      "question": "暖かい"
+    },
+    {
+      "furigana": "つめたい",
+      "question": "冷たい"
+    },
+    {
+      "furigana": "おおきい",
+      "question": "大きい"
+    },
+    {
+      "furigana": "ちいさい",
+      "question": "小さい"
+    },
+    {
+      "furigana": "たかい",
+      "question": "高い"
+    },
+    {
+      "furigana": "ひくい",
+      "question": "低い"
+    },
+    {
+      "furigana": "ながい",
+      "question": "長い"
+    },
+    {
+      "furigana": "みじかい",
+      "question": "短い"
+    },
+    {
+      "furigana": "おもい",
+      "question": "重い"
+    },
+    {
+      "furigana": "かるい",
+      "question": "軽い"
+    },
+    {
+      "furigana": "おおい",
+      "question": "多い"
+    },
+    {
+      "furigana": "すくない",
+      "question": "少ない"
+    },
+    {
+      "furigana": "あかるい",
+      "question": "明るい"
+    },
+    {
+      "furigana": "くらい",
+      "question": "暗い"
+    },
+    {
+      "furigana": "おおきい",
+      "question": "大きい"
+    },
+    {
+      "furigana": "ちいさい",
+      "question": "小さい"
+    },
+    {
+      "furigana": "たかい",
+      "question": "高い"
+    },
+    {
+      "furigana": "ひくい",
+      "question": "低い"
+    },
+    {
+      "furigana": "ながい",
+      "question": "長い"
+    },
+    {
+      "furigana": "みじかい",
+      "question": "短い"
+    },
+    {
+      "furigana": "おもい",
+      "question": "重い"
+    },
+    {
+      "furigana": "かるい",
+      "question": "軽い"
+    },
+    {
+      "furigana": "つよい",
+      "question": "強い"
+    },
+    {
+      "furigana": "よわい",
+      "question": "弱い"
+    },
+    {
+      "furigana": "あつい",
+      "question": "暑い"
+    },
+    {
+      "furigana": "さむい",
+      "question": "寒い"
+    },
+    {
+      "furigana": "あたたかい",
+      "question": "暖かい"
+    },
+    {
+      "furigana": "つめたい",
+      "question": "冷たい"
+    },
+    {
+      "furigana": "はやい",
+      "question": "速い"
+    },
+    {
+      "furigana": "おそい",
+      "question": "遅い"
+    },
+    {
+      "furigana": "おおきい",
+      "question": "大きい"
+    },
+    {
+      "furigana": "ちいさい",
+      "question": "小さい"
+    },
+    {
+      "furigana": "たかい",
+      "question": "高い"
+    },
+    {
+      "furigana": "ひくい",
+      "question": "低い"
+    },
+    {
+      "furigana": "ながい",
+      "question": "長い"
+    },
+    {
+      "furigana": "みじかい",
+      "question": "短い"
+    },
+    {
+      "furigana": "おもい",
+      "question": "重い"
+    },
+    {
+      "furigana": "かるい",
+      "question": "軽い"
+    },
+    {
+      "furigana": "つよい",
+      "question": "強い"
+    },
+    {
+      "furigana": "よわい",
+      "question": "弱い"
+    },
+    {
+      "furigana": "あつい",
+      "question": "暑い"
+    },
+    {
+      "furigana": "さむい",
+      "question": "寒い"
+    },
+    {
+      "furigana": "あたたかい",
+      "question": "暖かい"
+    },
+    {
+      "furigana": "つめたい",
+      "question": "冷たい"
+    }
+  ]
+}
