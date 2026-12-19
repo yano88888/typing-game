@@ -42,6 +42,7 @@ public class TypingManager : MonoBehaviour
     private const float StartingTime = 60f;
 
     private readonly List<Question> questions = new List<Question>();
+    private readonly HashSet<(string Prompt, string Reading)> questionKeys = new HashSet<(string, string)>();
     private AudioSource missSoundSource;
     private ChangeDictionary changeDictionary;
     private RomajiMatcher matcher;
@@ -51,6 +52,8 @@ public class TypingManager : MonoBehaviour
     private Texture2D importedBackground;
     [SerializeField] private TypingRoundPresentation presentation;
 
+    private readonly List<int> questionOrder = new List<int>();
+    private int nextQuestionPosition;
     private int lastQuestionIndex = -1;
     private int displayedSeconds = -1;
     private int score;
@@ -115,6 +118,7 @@ public class TypingManager : MonoBehaviour
             return;
         }
 
+        ShuffleQuestionOrder();
         ShowNextQuestion();
     }
 
@@ -176,14 +180,7 @@ public class TypingManager : MonoBehaviour
         if (!matcher.IsComplete) return false;
 
         ScoreCompletedWord();
-        if (creatorProject != null && lastQuestionIndex == questions.Count - 1)
-        {
-            EndGame("クリア！");
-        }
-        else
-        {
-            nextQuestionDelay = 0.1f;
-        }
+        nextQuestionDelay = 0.1f;
         return true;
     }
 
@@ -238,40 +235,60 @@ public class TypingManager : MonoBehaviour
             {
                 continue;
             }
-            if (!new RomajiMatcher(question.furigana, changeDictionary.dic).IsComplete)
+            var key = (question.question.Trim(), question.furigana.Trim());
+            if (!new RomajiMatcher(question.furigana, changeDictionary.dic).IsComplete && questionKeys.Add(key))
             {
                 questions.Add(question);
             }
         }
     }
 
+    private void ShuffleQuestionOrder()
+    {
+        questionOrder.Clear();
+        for (int index = 0; index < questions.Count; index++)
+        {
+            questionOrder.Add(index);
+        }
+
+        for (int index = questionOrder.Count - 1; index > 0; index--)
+        {
+            int other = UnityEngine.Random.Range(0, index + 1);
+            (questionOrder[index], questionOrder[other]) = (questionOrder[other], questionOrder[index]);
+        }
+
+        // Keep consecutive rounds from meeting at the same question.
+        if (questionOrder.Count > 1 && questionOrder[0] == lastQuestionIndex)
+        {
+            int other = UnityEngine.Random.Range(1, questionOrder.Count);
+            (questionOrder[0], questionOrder[other]) = (questionOrder[other], questionOrder[0]);
+        }
+
+        nextQuestionPosition = 0;
+    }
+
     private void ShowNextQuestion()
     {
-        int index = 0;
-        if (creatorProject != null)
-        {
-            index = lastQuestionIndex + 1;
-        }
-        else if (questions.Count > 1)
-        {
-            index = UnityEngine.Random.Range(0, lastQuestionIndex < 0 ? questions.Count : questions.Count - 1);
-            if (lastQuestionIndex >= 0 && index >= lastQuestionIndex)
-            {
-                index++;
-            }
-        }
+        int position = nextQuestionPosition + 1;
+        int index = questionOrder[nextQuestionPosition++];
         lastQuestionIndex = index;
+        if (nextQuestionPosition == questionOrder.Count)
+        {
+            ShuffleQuestionOrder();
+        }
 
         Question question = questions[index];
         matcher = new RomajiMatcher(question.furigana, changeDictionary.dic);
         CreatorMode mode = creatorProject == null ? CreatorMode.Japanese : creatorProject.mode;
         if (mode == CreatorMode.LongPassage)
         {
-            furiganaText.text = index + 1 < questions.Count ? "次の文： " + questions[index + 1].question : "最後の文";
+            furiganaText.text = questions.Count > 1
+                ? "次の文： " + questions[questionOrder[nextQuestionPosition]].question
+                : "";
         }
         else furiganaText.text = mode == CreatorMode.EnglishWords ? "" : question.furigana;
         questionText.text = question.question;
-        presentation.UpdatePosition(index + 1, questions.Count, mode);
+        presentation.UpdatePosition(position, questions.Count, mode);
         UpdateRomaji();
         PublishNextCharacter();
     }
@@ -317,12 +334,7 @@ public class TypingManager : MonoBehaviour
         if (consecutiveCorrect == 10)
         {
             score += 50;
-            if (creatorProject == null)
-            {
-                timeRemaining += 3;
-            }
             consecutiveCorrect = 0;
-            UpdateTimer();
         }
         progressSlider.value = consecutiveCorrect;
         UpdateScore();

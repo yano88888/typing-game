@@ -53,17 +53,15 @@ internal static class PracticeLibrary
 
         if (mode == CreatorMode.EnglishWords)
         {
-            var words = new List<string>(EnglishWords);
-            for (int i = 0; i < 12; i++)
+            foreach (string word in EnglishWords)
             {
-                int selected = Random.Range(i, words.Count);
-                (words[i], words[selected]) = (words[selected], words[i]);
-                practice.questions.Add(new Question { question = words[i], furigana = words[i] });
+                practice.questions.Add(new Question { question = word, furigana = word });
             }
         }
         else
         {
-            foreach (string line in Passages[Random.Range(0, Passages.Length)])
+            foreach (string[] passage in Passages)
+            foreach (string line in passage)
             {
                 int split = line.IndexOf('｜');
                 practice.questions.Add(new Question

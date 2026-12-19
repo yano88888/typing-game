@@ -371,7 +371,7 @@ public sealed class CreatorEditor : MonoBehaviour
         }
         questionHint.text = current.mode switch
         {
-            CreatorMode.LongPassage => "1行に一文ずつ「本文｜よみ」。上から順に続けて打ちます。",
+            CreatorMode.LongPassage => "1行に一文ずつ「本文｜よみ」。登録した文をランダムに出題します。",
             CreatorMode.EnglishWords => "1行に英単語を1語。読みは不要です（例：keyboard）。",
             _ => "1行に1問。「表示文｜よみ」の形で入力してください。",
         };
