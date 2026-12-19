@@ -19,7 +19,7 @@ public sealed class CreatorEditor : MonoBehaviour
     private static readonly Color Accent = new Color32(18, 107, 89, 255);
     private static readonly Color Play = new Color32(255, 220, 181, 255);
     private static readonly Color Error = new Color32(151, 47, 39, 255);
-    private static readonly string[] ColorNames = { "空", "若草", "すみれ", "雲", "生成り" };
+    private static readonly string[] ColorNames = { "空", "若草", "すみれ", "雲", "アイボリー" };
     private static readonly string[] ColorValues = { "#C9DFF6", "#D2EAD7", "#E7DDF3", "#D3D3D3", "#F3F2E9" };
     private const int MaxQuestionLength = 80;
     private const int MaxReadingLength = 32;
@@ -233,6 +233,10 @@ public sealed class CreatorEditor : MonoBehaviour
             int colorIndex = i;
             colorButtons[i] = MakeButton("CreatorColor" + i, colors, ColorNames[i], Neutral, Ink,
                 () => SetColor(colorIndex));
+            if (ColorNames[i].Length > 4)
+            {
+                colorButtons[i].GetComponentInChildren<Text>().fontSize = 14;
+            }
         }
 
         RectTransform image = Rect("CreatorImageOptions", settings);
